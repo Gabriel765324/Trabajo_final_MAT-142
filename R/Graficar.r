@@ -10,7 +10,7 @@ library(stringr)  # Funciones para limpiar y manipular texto (equivalente a .str
 # 1. LECTURA DE DATOS
 # ==============================================================================
 # Lee la primera hoja de "5_Base_madre.xlsx" y guarda la tabla en el objeto 'df'
-df <- read_excel("5_Base_madre.xlsx")
+df <- read_excel("Documentos/5_Base_madre.xlsx")
 
 # Nombre oficial del producto de alquiler en la base
 alquiler_oficial <- "Alquiler de la vivienda (departamento 2d o 3d)"
@@ -68,7 +68,7 @@ varianzas_ordenadas <- resumen %>%
   arrange(desc(varianza))
 
 # Abre una conexión hacia el archivo de texto "varianzas_por_producto.txt"
-archivo_txt <- file("varianzas_por_producto.txt", open = "wt", encoding = "UTF-8")
+archivo_txt <- file("R/varianzas_por_producto.txt", open = "wt", encoding = "UTF-8")
 
 # Escribe encabezados y cada fila formateada dentro del archivo .txt
 writeLines("VARIANZAS MUESTRALES DE PRECIOS POR PRODUCTO (ORDENADAS DE MAYOR A MENOR)", con = archivo_txt)
@@ -109,7 +109,7 @@ g_medias <- ggplot(resumen, aes(x = reorder(Producto_Grupo, media), y = media)) 
   theme_minimal(base_size = 11)
 
 print(g_medias)
-ggsave("01_barras_medias.png", g_medias, width = 11, height = 7, dpi = 300)
+ggsave("R/01_barras_medias.png", g_medias, width = 11, height = 7, dpi = 300)
 
 # ==============================================================================
 # 6. GRÁFICO DE BARRAS: MEDIANAS DE PRECIOS
@@ -128,13 +128,13 @@ g_medianas <- ggplot(resumen, aes(x = reorder(Producto_Grupo, mediana), y = medi
   theme_minimal(base_size = 11)
 
 print(g_medianas)
-ggsave("02_barras_medianas.png", g_medianas, width = 11, height = 7, dpi = 300)
+ggsave("R/02_barras_medianas.png", g_medianas, width = 11, height = 7, dpi = 300)
 
 # ==============================================================================
 # 7. BOXPLOTS INDIVIDUALES POR CADA PRODUCTO / GRUPO
 # ==============================================================================
 # Crea la carpeta 'boxplots_productos' si todavía no existe
-dir.create("boxplots_productos", showWarnings = FALSE)
+dir.create("R/boxplots_productos", showWarnings = FALSE)
 
 # Recorre cada producto/grupo único y guarda su boxplot como imagen PNG
 for (prod in sort(unique(df_proc$Producto_Grupo))) {
@@ -161,7 +161,7 @@ for (prod in sort(unique(df_proc$Producto_Grupo))) {
     str_replace_all("^_|_$", "")
 
   ggsave(
-    filename = file.path("boxplots_productos", paste0("boxplot_", nombre_archivo, ".png")),
+    filename = file.path("R/boxplots_productos", paste0("boxplot_", nombre_archivo, ".png")),
     plot     = g_box,
     width    = 6.5,
     height   = 5,
@@ -207,7 +207,7 @@ g_hist_var <- ggplot(df_hist_var, aes(x = Precio_Bs)) +
   theme_minimal(base_size = 12)
 
 print(g_hist_var)
-ggsave("04_histograma_mayor_varianza.png", g_hist_var, width = 8, height = 5, dpi = 300)
+ggsave("R/04_histograma_mayor_varianza.png", g_hist_var, width = 8, height = 5, dpi = 300)
 
 # ==============================================================================
 # 9. HISTOGRAMA ESPECÍFICO DE "ALMUERZO" — STURGES
@@ -242,7 +242,7 @@ if (nrow(df_almuerzo) > 0) {
     theme_minimal(base_size = 12)
 
   print(g_hist_almuerzo)
-  ggsave("05_histograma_almuerzo.png", g_hist_almuerzo, width = 8, height = 5, dpi = 300)
+  ggsave("R/05_histograma_almuerzo.png", g_hist_almuerzo, width = 8, height = 5, dpi = 300)
 } else {
   warning("No se encontraron registros válidos para 'Almuerzo'.")
 }

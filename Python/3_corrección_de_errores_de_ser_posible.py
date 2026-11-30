@@ -1,6 +1,6 @@
 import pandas as pd
 #Lectura de la base de datos.
-df = pd.read_excel("2_Nombres_estandarizados.xlsx", sheet_name=0, engine="openpyxl")
+df = pd.read_excel("../Documentos/2_Nombres_estandarizados.xlsx", sheet_name=0, engine="openpyxl")
 #Reemplazos faltantes en el diccionario.
 df["Unidad"] = df["Unidad"].replace({
     "litros": "Litro",
@@ -53,7 +53,7 @@ precio_cero = precio_num <= 0
 a_eliminar = falta_dato | tiene_no_usar | precio_cero
 df = df.loc[~a_eliminar].copy()
 
-#Ver cuántos datos se eliminó (fueron 620).
+#Ver cuántos datos se eliminó (fueron 849).
 print(f"Filas con datos faltantes: {falta_dato.sum()}")
 print(f"Filas con 'No usar.': {tiene_no_usar.sum()}")
 print(f"Total de filas eliminadas: {(falta_dato | tiene_no_usar).sum()}")
@@ -88,5 +88,5 @@ for i in range(len(Lista_de_mercados)):
 df["Zona"] = Lista_de_zonas
 
 #Guardar los datos.
-df.to_csv("3_Errores_corregidos.csv", index=False, encoding="utf-8-sig")
-df.to_excel("3_Errores_corregidos.xlsx", index=False, engine="openpyxl")
+df.to_csv("../Documentos/3_Errores_corregidos.csv", index=False, encoding="utf-8-sig")
+df.to_excel("../Documentos/3_Errores_corregidos.xlsx", index=False, engine="openpyxl")

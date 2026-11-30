@@ -2,29 +2,21 @@ VARIANZAS MUESTRALES DE PRECIOS POR PRODUCTO (ORDENADAS DE MAYOR A MENOR)
 Nota: Alquiler separado en 'Mes' y 'Metro cuadrado'.
 --------------------------------------------------------------------------------
  1. Alquiler de la vivienda (departamento 2d o 3d)       | n =   46 | Varianza muestral =  718164.2512
- 2. Papa                                                 | n =  599 | Varianza muestral =  363542.4880
- 3. Alquiler de la vivienda (Mes)                        | n =  235 | Varianza muestral =  356100.7081
- 4. papa                                                 | n =   14 | Varianza muestral =   34617.9390
- 5. Alquiler de la vivienda (Metro cuadrado)             | n =   54 | Varianza muestral =     304.8657
- 6. Mantequilla pil 200gr                                | n =  616 | Varianza muestral =     109.7650
- 7. Arroz                                                | n =  575 | Varianza muestral =      33.4918
- 8. Carne de res sin hueso                               | n =  596 | Varianza muestral =      32.5564
- 9. Cebolla morada sin cola                              | n =  538 | Varianza muestral =      14.8834
-10. Bebidas gaseosas Cocacola 2lt                        | n =  612 | Varianza muestral =      13.6821
-11. Carne de pollo                                       | n =  568 | Varianza muestral =       4.6501
-12. Almuerzo                                             | n =  498 | Varianza muestral =       4.6221
-13. Aceite                                               | n =  550 | Varianza muestral =       2.2221
-14. Azúcar                                              | n =  488 | Varianza muestral =       2.1430
-15. Carne de Pollo                                       | n =    3 | Varianza muestral =       1.7500
-16. Manzana roja                                         | n =  469 | Varianza muestral =       1.4175
-17. almuerzo                                             | n =    4 | Varianza muestral =       0.9167
-18. Leche pasteurizada (píl bolsa de 1 litro)           | n =  586 | Varianza muestral =       0.8794
-19. Tomate                                               | n =  602 | Varianza muestral =       0.3570
-20. Manzana Roja                                         | n =   36 | Varianza muestral =       0.2109
-21. Papel higiénico nacional normal                     | n =  362 | Varianza muestral =       0.1413
-22. tomate                                               | n =   10 | Varianza muestral =       0.0480
-23. aceite                                               | n =    4 | Varianza muestral =       0.0367
-24. Huevos (unidad)                                      | n =  621 | Varianza muestral =       0.0226
-25. Pan corriente marraqueta                             | n =  414 | Varianza muestral =       0.0000
-26. huevos (unidad)                                      | n =    3 | Varianza muestral =       0.0000
-27. pan corriente marraqueta                             | n =   10 | Varianza muestral =       0.0000
+ 2. Alquiler de la vivienda (Mes)                        | n =  223 | Varianza muestral =  388323.2111
+ 3. Papa                                                 | n =  598 | Varianza muestral =  366729.5669
+ 4. Alquiler de la vivienda (Metro cuadrado)             | n =   54 | Varianza muestral =     304.8657
+ 5. Mantequilla pil 200gr                                | n =  601 | Varianza muestral =     106.4306
+ 6. Arroz                                                | n =  575 | Varianza muestral =      33.4918
+ 7. Carne de res sin hueso                               | n =  579 | Varianza muestral =      31.0265
+ 8. Bebidas gaseosas Cocacola 2lt                        | n =  597 | Varianza muestral =      13.5201
+ 9. Almuerzo                                             | n =  488 | Varianza muestral =       4.8261
+10. Carne de pollo                                       | n =  555 | Varianza muestral =       4.6427
+11. Azúcar                                              | n =  469 | Varianza muestral =       1.9597
+12. Aceite                                               | n =  509 | Varianza muestral =       1.4635
+13. Manzana roja                                         | n =  486 | Varianza muestral =       1.1439
+14. Leche pasteurizada (píl bolsa de 1 litro)           | n =  547 | Varianza muestral =       0.6138
+15. Cebolla morada sin cola                              | n =  346 | Varianza muestral =       0.1988
+16. Tomate                                               | n =  511 | Varianza muestral =       0.1777
+17. Papel higiénico nacional normal                     | n =  358 | Varianza muestral =       0.1426
+18. Huevos (unidad)                                      | n =  610 | Varianza muestral =       0.0229
+19. Pan corriente marraqueta                             | n =  413 | Varianza muestral =       0.0000

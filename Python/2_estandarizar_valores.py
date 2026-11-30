@@ -1,6 +1,6 @@
 import pandas as pd
 #Lectura de la base de datos.
-df = pd.read_excel("1_Columnas_innecesarias_quitadas.xlsx", sheet_name=0, engine="openpyxl")
+df = pd.read_excel("../Documentos/1_Columnas_innecesarias_quitadas.xlsx", sheet_name=0, engine="openpyxl")
 #Selección de las columnas.
 Columnas = ["Ciudad", "Zona", "Mercado"]
 for Columna in Columnas:
@@ -88,50 +88,52 @@ df["Precio_Bs"] = df["Precio_Bs"].replace({
 #Diccionario para nombres de productos.
 diccionario_productos = {
     # --- Códigos (con y sin espacio no separable \xa0) ---
-    "\xa011110101": "Almuerzo",
-    "11110101": "Almuerzo",
-    "\xa001120102": "Carne de res sin hueso",
-    "01120102": "Carne de res sin hueso",
-    "\xa004110101": "Alquiler de la vivienda (departamento 2d o 3d)",
-    "04110101": "Alquiler de la vivienda (departamento 2d o 3d)",
-    "\xa001220201": "Bebidas gaseosas Cocacola 2lt",
-    "01220201": "Bebidas gaseosas Cocacola 2lt",
-    "\xa001120601": "Carne de pollo",
-    "01120601": "Carne de pollo",
-    "\xa001110101": "Pan corriente marraqueta",
-    "01110101": "Pan corriente marraqueta",
-    "\xa001140102": "Leche pasteurizada (píl bolsa de 1 litro)",
-    "01140102": "Leche pasteurizada (píl bolsa de 1 litro)",
-    "\xa012130403": "Papel higiénico nacional normal",
-    "12130403": "Papel higiénico nacional normal",
-    "\xa001140401": "Huevos (unidad)",
-    "01140401": "Huevos (unidad)",
-    "\xa001110301": "Arroz",
+    "\xa011110101": "No usar.",
+    "11110101": "No usar.",
+    "\xa001120102": "No usar.",
+    "01120102": "No usar.",
+    "\xa004110101": "No usar.",
+    "04110101": "No usar.",
+    "\xa001220201": "No usar.",
+    "01220201": "No usar.",
+    "\xa001120601": "No usar.",
+    "01120601": "No usar.",
+    "\xa001110101": "No usar.",
+    "01110101": "No usar.",
+    "\xa001140102": "No usar.",
+    "01140102": "No usar.",
+    "\xa012130403": "No usar.",
+    "12130403": "No usar.",
+    "\xa001140401": "No usar.",
+    "01140401": "No usar.",
+    "\xa001110301": "No usar.",
     "01110301": "Arroz",
-    "\xa001170129": "Tomate",
-    "01170129": "Tomate",
-    "\xa001170112": "Cebolla morada sin cola",
-    "01170112": "Cebolla morada sin cola",
-    "\xa001160147": "Manzana roja",
-    "01160147": "Manzana roja",
-    "\xa001150101": "Aceite",
-    "01150101": "Aceite",
-    "\xa001170201": "Papa",
-    "01170201": "Papa",
-    "\xa001180101": "Azúcar",
-    "01180101": "Azúcar",
-    "\xa001150201": "Mantequilla pil 200gr",
-    "01150201": "Mantequilla pil 200gr",
+    "\xa001170129": "No usar.",
+    "01170129": "No usar.",
+    "\xa001170112": "No usar.",
+    "01170112": "No usar.",
+    "\xa001160147": "No usar.",
+    "01160147": "No usar.",
+    "\xa001150101": "No usar.",
+    "01150101": "No usar.",
+    "\xa001170201": "No usar.",
+    "01170201": "No usar.",
+    "\xa001180101": "No usar.",
+    "01180101": "No usar.",
+    "\xa001150201": "No usar.",
+    "01150201": "No usar.",
 
     # --- Aceite ---
     "Aceite": "Aceite",
     "Aceite ": "Aceite",
+    "aceite": "Aceite",
     "Aceite.": "Aceite",
     "Botella de aceite (Marca FINO de 1 lt)": "Aceite",
 
     # --- Almuerzo ---
     "Almuerzo": "Almuerzo",
     "Almuerzo.": "Almuerzo",
+    "almuerzo": "Almuerzo",
     "Almuerzo pensionado": "Almuerzo",
     "Almuerzo no pensionado": "Almuerzo",
 
@@ -184,6 +186,7 @@ diccionario_productos = {
     "Pollo": "Carne de pollo",
     "carne de pollo ": "Carne de pollo",
     "pollo": "Carne de pollo",
+    "Carne de Pollo": "Carne de pollo",
 
     # --- Carne de res sin hueso ---
     "Carne de res sin hueso": "Carne de res sin hueso",
@@ -214,6 +217,7 @@ diccionario_productos = {
     "Huevos.": "Huevos (unidad)",
     "huevos": "Huevos (unidad)",
     "HUEVOS": "Huevos (unidad)",
+    "huevos (unidad)": "Huevos (unidad)",
 
     # --- Leche pasteurizada (píl bolsa de 1 litro) ---
     "Leche pasteurizada (píl bolsa de 1 litro)": "Leche pasteurizada (píl bolsa de 1 litro)",
@@ -257,6 +261,7 @@ diccionario_productos = {
     "manzana roja ": "Manzana roja",
     "M roja": "Manzana roja",
     "Manazana roja": "Manzana roja",
+    "Manzana Roja": "Manzana roja",
 
     # --- Pan corriente marraqueta ---
     "Pan corriente marraqueta": "Pan corriente marraqueta",
@@ -269,8 +274,10 @@ diccionario_productos = {
     "pan corriendo marraqueta ": "Pan corriente marraqueta",
     "Pan Marra": "Pan corriente marraqueta",
     "Pan corriente ": "Pan corriente marraqueta",
+    "pan corriente marraqueta": "Pan corriente marraqueta",
 
     # --- Papa ---
+    "papa": "Papa",
     "Papa": "Papa",
     "Papa ": "Papa",
     "Papa.": "Papa",
@@ -290,8 +297,10 @@ diccionario_productos = {
     "Papel Higenico normal Nacional": "Papel higiénico nacional normal",
     "Papel Higiénico": "Papel higiénico nacional normal",
     "Papel higienico nacional": "Papel higiénico nacional normal",
+    "Producto": "Papel higiénico nacional normal",
 
     # --- Tomate ---
+    "tomate": "Tomate",
     "Tomate": "Tomate",
     "Tomate pera": "Tomate",
     "Tomate.": "Tomate",
@@ -536,5 +545,5 @@ sin_numero = s_unidad.str.replace(r"^\d+(?:[.,]\d+)?\s*", "", regex=True).str.st
 df["Unidad"] = sin_numero.where(sin_numero != "", s_unidad)
 
 #Guardar los cambios.
-df.to_csv("2_Nombres_estandarizados.csv", index=False, encoding="utf-8-sig")
-df.to_excel("2_Nombres_estandarizados.xlsx", index=False, engine="openpyxl")
+df.to_csv("../Documentos/2_Nombres_estandarizados.csv", index=False, encoding="utf-8-sig")
+df.to_excel("../Documentos/2_Nombres_estandarizados.xlsx", index=False, engine="openpyxl")
