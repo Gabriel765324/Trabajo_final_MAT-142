@@ -1,6 +1,6 @@
 import pandas as pd
 #Lectura de la base de datos unificada.
-df = pd.read_excel("Base_de_datos.xlsx", sheet_name=0, engine="openpyxl")
+df = pd.read_excel("0_Base_de_datos.xlsx", sheet_name=0, engine="openpyxl")
 #Quitar las columnas que no son necesarias.
 columnas_a_quitar = ["Equipo", "Paralelo", "Grupo", "Oferta", "Código de grupo ", "Disponible_SINo", "Equipo_ID",
                      "Unnamed: 10", "Puesto_ID", "Oferta_SiNo", "Disponible_SiNo", "Paralelo ", "Disponible_Si/No"]

@@ -18,6 +18,36 @@ df["Unidad"] = df["Unidad"].replace({
     "LITRO": "Litro"
 })
 
+#Corrección de fechas y borrado de fechas que están fuera de los fines de semana.
+Fechas = df["Fecha_YYYY-MM-DD"].tolist()
+for i in range(len(Fechas)):
+    if pd.isna(Fechas[i]):
+        continue
+    if len(Fechas[i]) != 10:
+        Fechas[i] = "No usar."
+        continue
+    if int(Fechas[i][5:7]) != 11:
+        Fechas[i] = Fechas[i][0:5] + Fechas[i][8:] + Fechas[i][4:7]
+    if int(Fechas[i][5:7]) != 11:
+        Fechas[i] = "No usar."
+        continue
+    if int(Fechas[i][8:]) < 6:
+        Fechas[i] = Fechas[i][0:8] + "06"
+    if int(Fechas[i][8:]) > 8 or int(Fechas[i][8:]) < 13:
+        Fechas[i] = Fechas[i][0:8] + "13"
+    if int(Fechas[i][8:]) > 13:
+        Fechas[i] = "No usar."
+df["Fecha_YYYY-MM-DD"] = Fechas
+
+#Añadir observaciones a datos sin observaciones.
+Observaciones = df["Observaciones"].tolist()
+for i in range(len(Observaciones)):
+    if pd.isna(Observaciones[i]):
+        Observaciones[i] = "Ninguna."
+    if len(Observaciones[i]) <= 0:
+        Observaciones[i] = "Ninguna."
+df["Observaciones"] = Observaciones
+
 #Columnas para revisar.
 cols_clave = [
     "Código de grupo",
@@ -53,7 +83,7 @@ precio_cero = precio_num <= 0
 a_eliminar = falta_dato | tiene_no_usar | precio_cero
 df = df.loc[~a_eliminar].copy()
 
-#Ver cuántos datos se eliminó (fueron 849).
+#Ver cuántos datos se eliminó (fueron 865).
 print(f"Filas con datos faltantes: {falta_dato.sum()}")
 print(f"Filas con 'No usar.': {tiene_no_usar.sum()}")
 print(f"Total de filas eliminadas: {(falta_dato | tiene_no_usar).sum()}")
@@ -87,16 +117,8 @@ for i in range(len(Lista_de_mercados)):
     Lista_de_zonas[i] = Diccionario_de_zonas[Lista_de_mercados[i]]
 df["Zona"] = Lista_de_zonas
 
-#                  0123456789
-Fechas = df["Fecha_YYYY-MM-DD"].tolist()
-for i in range(len(Fechas)):
-    if int(Fechas[i][5:7]) != 11:
-        Fechas[i] = Fechas[i][0:5] + Fechas[i][8:] + Fechas[i][4:7]
-    if int(Fechas[i][8:]) < 6:
-        Fechas[i] = Fechas[i][0:8] + "06"
-    if int(Fechas[i][8:]) > 8 or int(Fechas[i][8:]) < 13:
-        Fechas[i] = Fechas[i][0:8] + "13"
-df["Fecha_YYYY-MM-DD"] = Fechas
+#Crear columna de folio.
+df.insert(0, "Folio", [f"D{i:05d}" for i in range(1, len(df) + 1)])
 
 #Guardar los datos.
 df.to_csv("3_Errores_corregidos.csv", index=False, encoding="utf-8-sig")
