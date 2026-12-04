@@ -322,6 +322,8 @@ diccionario_limpio = {
 }
 
 df["Producto"] = df["Producto"].replace(diccionario_limpio) #Aplicación del diccionario.
+diccionario_limpio = { "Huevos (unidad)" : "Huevos" }
+df["Producto"] = df["Producto"].replace(diccionario_limpio)
 
 #Estandarización de fechas.
 df["Fecha_YYYY-MM-DD"] = (

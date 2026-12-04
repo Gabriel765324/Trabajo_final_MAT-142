@@ -22,21 +22,32 @@ df["Unidad"] = df["Unidad"].replace({
 Fechas = df["Fecha_YYYY-MM-DD"].tolist()
 for i in range(len(Fechas)):
     if pd.isna(Fechas[i]):
-        continue
-    if len(Fechas[i]) != 10:
+        print(Fechas[i], "No, está vacío.")
         Fechas[i] = "No usar."
         continue
-    if int(Fechas[i][5:7]) != 11:
-        Fechas[i] = Fechas[i][0:5] + Fechas[i][8:] + Fechas[i][4:7]
-    if int(Fechas[i][5:7]) != 11:
+    if len(Fechas[i]) != 10:
+        print(Fechas[i], "No, no es válido.")
+        Fechas[i] = "No usar."
+        continue
+    if Fechas[i][0:4] != "2026":
+        print(Fechas[i], "No, no es de este año.")
+        Fechas[i] = "No usar."
+        continue
+    if Fechas[i][5:7] != "11":
+        Fechas[i] = Fechas[i][0:4] + "-" + Fechas[i][8:] + "-" + Fechas[i][5:7]
+    if Fechas[i][5:7] != "11" or int(Fechas[i][8:]) < 2:
+        print(Fechas[i], "No, no es de noviembre o es de antes del día de inicio.")
         Fechas[i] = "No usar."
         continue
     if int(Fechas[i][8:]) < 6:
         Fechas[i] = Fechas[i][0:8] + "06"
-    if int(Fechas[i][8:]) > 8 or int(Fechas[i][8:]) < 13:
+    if int(Fechas[i][8:]) > 8 and int(Fechas[i][8:]) < 13:
         Fechas[i] = Fechas[i][0:8] + "13"
-    if int(Fechas[i][8:]) > 13:
+    if int(Fechas[i][8:]) > 15:
+        print(Fechas[i], "No, es de después del día de inicio.")
         Fechas[i] = "No usar."
+        continue
+    print(Fechas[i])
 df["Fecha_YYYY-MM-DD"] = Fechas
 
 #Añadir observaciones a datos sin observaciones.
@@ -83,10 +94,11 @@ precio_cero = precio_num <= 0
 a_eliminar = falta_dato | tiene_no_usar | precio_cero
 df = df.loc[~a_eliminar].copy()
 
-#Ver cuántos datos se eliminó (fueron 865).
+#Ver cuántos datos se eliminó (fueron 4205).
 print(f"Filas con datos faltantes: {falta_dato.sum()}")
 print(f"Filas con 'No usar.': {tiene_no_usar.sum()}")
-print(f"Total de filas eliminadas: {(falta_dato | tiene_no_usar).sum()}")
+print(f"Filas con precio 0: {precio_cero.sum()}")
+print(f"Total de filas eliminadas: {(falta_dato | tiene_no_usar | precio_cero).sum()}")
 
 #Extracción de las columnas de Mercado y Zona.
 Lista_de_mercados = df["Mercado"].tolist()
@@ -116,9 +128,6 @@ Diccionario_de_zonas = {
 for i in range(len(Lista_de_mercados)):
     Lista_de_zonas[i] = Diccionario_de_zonas[Lista_de_mercados[i]]
 df["Zona"] = Lista_de_zonas
-
-#Crear columna de folio.
-df.insert(0, "Folio", [f"D{i:05d}" for i in range(1, len(df) + 1)])
 
 #Guardar los datos.
 df.to_csv("3_Errores_corregidos.csv", index=False, encoding="utf-8-sig")

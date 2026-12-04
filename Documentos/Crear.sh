@@ -9,5 +9,6 @@ rm -rf Base_madre*
 python 0_unir_datos.py
 python 1_quitar_columnas_innecesarias.py
 python 2_estandarizar_valores.py
-python 3_corrección_de_errores_y_asignaci_n_de_folio.py
+python 3_corrección_de_errores.py > Fechas_malas.txt
+echo "$(cat Fechas_malas.txt | grep -c 'No, ') cotizaciones no se hicieron en las fechas permitidas. Estos no son todos los borrados, pero sí es la mayor fuente de borrados."
 python 4_unificación_de_unidades.py
