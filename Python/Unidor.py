@@ -1,6 +1,6 @@
 from pathlib import Path
 import pandas as pd
-Carpeta = Path("../Documentos")
+Carpeta = Path(".")
 Tablas = []
 #Recorre todos los archivos .xlsx de la carpeta.
 for Archivo in Carpeta.glob("*.xlsx"):
@@ -35,5 +35,5 @@ if col_objetivo in df_combinado.columns:
     df_combinado = df_combinado[[col_objetivo] + otras_columnas]
 
 #Creación de los archivos de las bases de datos.
-df_combinado.to_excel("../Documentos/Base_de_datos.xlsx", index=False)
-df_combinado.to_csv("../Documentos/Base_de_datos.csv", index=False, encoding="utf-8-sig")
+df_combinado.to_excel("Base_de_datos.xlsx", index=False)
+df_combinado.to_csv("Base_de_datos.csv", index=False, encoding="utf-8-sig")

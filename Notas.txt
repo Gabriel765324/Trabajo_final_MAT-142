@@ -1,0 +1,46 @@
+a) Analizar variables cualitativas (todo menos el precio) y la variable cualitativa de precios.
+Se recomienda un diccionario de códigos:
+Ciudades
+1. La Paz.
+2. El Alto.
+Mercado
+1. ...
+.
+.
+.
+18. ...
+
+Hacer frecuencia de fechas. Se recomienda borrar lo hecho luego del 15 de noviembre
+y cambiar la fecha de lo hecho en las semanas al viernes.
+
+Tratar de comparar con la inflación de noviembre del Instituto Nacional De Estadística.
+
+Usar tablas dinámicas en Excel para el análisis de las variables. Las funciones que se
+pueden usar son cuenta para variables cualitativas; y promedio, varianza y desviación
+estándar para variables cuantitativas.
+
+Solo usar cotizaciones en metros cuadrados en alquiler de vivienda.
+
+Colocar en la hoja llamada Base_madre la base de datos limpia.
+
+El archivo de Excel a entregar debe tener la base de datos limpia.
+
+b) Valores atípicos o extremos.
+
+Borrar lo que sea atípico o extremo. Atípico está un poco más cercano a lo típico que extremo.
+
+Ver cuántos son atípicos (Tukey) y extremos (3 RIQ).
+
+Los gráficos van solo en el informe, no en Excel.
+Tomar en cuenta que sí hay que presentar los códigos para los gráficos si se usa python.
+
+El informe debe tener todos los objetivos del documento del Google Drive.
+
+El informe debe tener un mínimo de _ páginas y un mínimo de _ páginas.
+
+El huevo se debe medir en maple, la mantequilla en 200 gramos y la papa en arrobas sí o sí.
+
+En el diagrama de boxplot conservar los valores extremos para la primera vez y luego quitarlos.
+
+Quitar los valores atípicos y extremos para calcular la media, mediana, varianza, desviación
+estándar, etcétera.

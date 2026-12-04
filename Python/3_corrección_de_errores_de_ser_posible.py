@@ -1,6 +1,6 @@
 import pandas as pd
 #Lectura de la base de datos.
-df = pd.read_excel("../Documentos/2_Nombres_estandarizados.xlsx", sheet_name=0, engine="openpyxl")
+df = pd.read_excel("2_Nombres_estandarizados.xlsx", sheet_name=0, engine="openpyxl")
 #Reemplazos faltantes en el diccionario.
 df["Unidad"] = df["Unidad"].replace({
     "litros": "Litro",
@@ -87,6 +87,17 @@ for i in range(len(Lista_de_mercados)):
     Lista_de_zonas[i] = Diccionario_de_zonas[Lista_de_mercados[i]]
 df["Zona"] = Lista_de_zonas
 
+#                  0123456789
+Fechas = df["Fecha_YYYY-MM-DD"].tolist()
+for i in range(len(Fechas)):
+    if int(Fechas[i][5:7]) != 11:
+        Fechas[i] = Fechas[i][0:5] + Fechas[i][8:] + Fechas[i][4:7]
+    if int(Fechas[i][8:]) < 6:
+        Fechas[i] = Fechas[i][0:8] + "06"
+    if int(Fechas[i][8:]) > 8 or int(Fechas[i][8:]) < 13:
+        Fechas[i] = Fechas[i][0:8] + "13"
+df["Fecha_YYYY-MM-DD"] = Fechas
+
 #Guardar los datos.
-df.to_csv("../Documentos/3_Errores_corregidos.csv", index=False, encoding="utf-8-sig")
-df.to_excel("../Documentos/3_Errores_corregidos.xlsx", index=False, engine="openpyxl")
+df.to_csv("3_Errores_corregidos.csv", index=False, encoding="utf-8-sig")
+df.to_excel("3_Errores_corregidos.xlsx", index=False, engine="openpyxl")

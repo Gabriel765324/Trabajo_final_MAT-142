@@ -1,6 +1,6 @@
 import pandas as pd
 #Lectura de la base de datos.
-df = pd.read_excel("../Documentos/3_Errores_corregidos.xlsx", sheet_name=0, engine="openpyxl")
+df = pd.read_excel("3_Errores_corregidos.xlsx", sheet_name=0, engine="openpyxl")
 
 #Extracción de las columnas de Unidad y Precio_Bs.
 Unidades = df["Unidad"].tolist()
@@ -40,5 +40,5 @@ df["Unidad"] = Unidades
 df["Precio_Bs"] = Valores
 
 #Guardado de los datos.
-df.to_csv("../Documentos/4_Unidades_unificadas.csv", index=False, encoding="utf-8-sig")
-df.to_excel("../Documentos/4_Unidades_unificadas.xlsx", index=False, engine="openpyxl")
+df.to_csv("4_Unidades_unificadas.csv", index=False, encoding="utf-8-sig")
+df.to_excel("4_Unidades_unificadas.xlsx", index=False, engine="openpyxl")

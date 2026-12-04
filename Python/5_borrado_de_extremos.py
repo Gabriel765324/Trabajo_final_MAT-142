@@ -1,6 +1,6 @@
 import pandas as pd
 #Lectura de la base de datos.
-df = pd.read_excel("../Documentos/4_Unidades_unificadas.xlsx", sheet_name=0, engine="openpyxl")
+df = pd.read_excel("4_Unidades_unificadas.xlsx", sheet_name=0, engine="openpyxl")
 #Hacer que los números dejen de ser interpretados como texto.
 Contador_de_borrados = 0
 while True:
@@ -36,5 +36,5 @@ while True:
 
 print(Contador_de_borrados, "elementos fueron borrados.") #1120
 #Se guardan los datos en la base final.
-df.to_csv("../Documentos/5_Base_madre.csv", index=False, encoding="utf-8-sig")
-df.to_excel("../Documentos/5_Base_madre.xlsx", index=False, engine="openpyxl")
+df.to_csv("5_Base_madre.csv", index=False, encoding="utf-8-sig")
+df.to_excel("5_Base_madre.xlsx", index=False, engine="openpyxl")

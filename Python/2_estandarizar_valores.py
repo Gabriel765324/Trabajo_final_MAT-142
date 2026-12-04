@@ -1,6 +1,6 @@
 import pandas as pd
 #Lectura de la base de datos.
-df = pd.read_excel("../Documentos/1_Columnas_innecesarias_quitadas.xlsx", sheet_name=0, engine="openpyxl")
+df = pd.read_excel("1_Columnas_innecesarias_quitadas.xlsx", sheet_name=0, engine="openpyxl")
 #Selección de las columnas.
 Columnas = ["Ciudad", "Zona", "Mercado"]
 for Columna in Columnas:
@@ -545,5 +545,5 @@ sin_numero = s_unidad.str.replace(r"^\d+(?:[.,]\d+)?\s*", "", regex=True).str.st
 df["Unidad"] = sin_numero.where(sin_numero != "", s_unidad)
 
 #Guardar los cambios.
-df.to_csv("../Documentos/2_Nombres_estandarizados.csv", index=False, encoding="utf-8-sig")
-df.to_excel("../Documentos/2_Nombres_estandarizados.xlsx", index=False, engine="openpyxl")
+df.to_csv("2_Nombres_estandarizados.csv", index=False, encoding="utf-8-sig")
+df.to_excel("2_Nombres_estandarizados.xlsx", index=False, engine="openpyxl")
