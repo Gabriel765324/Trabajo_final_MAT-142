@@ -17,12 +17,12 @@ clave_grupo = df["Producto"].where(
 q1 = precios.groupby(clave_grupo).transform(lambda s: s.quantile(0.25))
 q3 = precios.groupby(clave_grupo).transform(lambda s: s.quantile(0.75))
 riq = q3 - q1
-#Se definen los límites para los valores extremos.
-limite_inferior = q1 - 1.5 * riq
-limite_superior = q3 + 1.5 * riq
+#Se definen los límites para los valores tan extremos que están mal.
+limite_inferior = q1 - 8 * riq
+limite_superior = q3 + 8 * riq
 es_extremo = (precios < limite_inferior) | (precios > limite_superior)
-print(es_extremo.sum(), "elementos fueron borrados.") #1120
 df = df.loc[~es_extremo].copy()
+print(es_extremo.sum(), "elementos extremos.") #124
 
 #Se guardan los datos en la base final.
 df.to_csv("Base_madre.csv", index=False, encoding="utf-8-sig")
