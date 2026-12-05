@@ -320,6 +320,7 @@ D00318,proba1p1g17,El Alto,Campesino,Villa Santa Rosa,2026-11-07,Pan corriente m
 D00319,proba1p1g17,El Alto,Campesino,Villa Santa Rosa,2026-11-07,Pan corriente marraqueta,Unidad,1.0,,Ninguna
 D00320,proba1p1g17,El Alto,Campesino,Villa Santa Rosa,2026-11-07,Pan corriente marraqueta,Unidad,1.0,,Ninguna
 D00321,proba1p1g17,El Alto,Campesino,Villa Santa Rosa,2026-11-07,Pan corriente marraqueta,Unidad,1.0,,Ninguna
+D00322,proba1p1g17,El Alto,Campesino,Villa Santa Rosa,2026-11-07,Pan corriente marraqueta,Unidad,0.8,,Ninguna
 D00323,proba1p1g17,La Paz,Yungas,Miraflores,2026-11-14,Pan corriente marraqueta,Unidad,1.0,,Ninguna
 D00324,proba1p1g17,La Paz,Yungas,Miraflores,2026-11-14,Pan corriente marraqueta,Unidad,1.0,,Ninguna
 D00325,proba1p1g17,La Paz,Yungas,Miraflores,2026-11-14,Pan corriente marraqueta,Unidad,1.0,,Ninguna
@@ -427,6 +428,7 @@ D00426,19,La Paz,Lanza,Centro,2026-11-08,Carne de pollo,Kilogramo,21.5,Kilo,Prec
 D00427,19,La Paz,Lanza,Centro,2026-11-08,Carne de pollo,Kilogramo,17.0,Kilo,Precio directo
 D00428,19,La Paz,Lanza,Centro,2026-11-08,Aceite,Litro,21.0,Botella 1 L,Precio directo
 D00429,19,La Paz,Lanza,Centro,2026-11-08,Aceite,Litro,19.0,Botella 1 L,Precio directo
+D00430,19,La Paz,Lanza,Centro,2026-11-08,Pan corriente marraqueta,Unidad,0.8,Unidad,Precio directo
 D00431,19,La Paz,Lanza,Centro,2026-11-14,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.0,Bolsa 1 lt,Precio directo
 D00432,19,La Paz,Lanza,Centro,2026-11-14,Manzana roja,Unidad,3.0,Unidad,Precio por unidad
 D00433,19,La Paz,Lanza,Centro,2026-11-14,Carne de res sin hueso,Kilogramo,90.0,Kilo,Precio directo
@@ -444,6 +446,7 @@ D00445,19,La Paz,Lanza,Centro,2026-11-14,Mantequilla pil 200gr,200 gramos,26.0,E
 D00446,19,La Paz,Lanza,Centro,2026-11-14,Mantequilla pil 200gr,200 gramos,16.0,Envase 200 gr,Bs 80.00/kg equiv.
 D00447,19,La Paz,Lanza,Centro,2026-11-14,Pan corriente marraqueta,Unidad,1.0,Unidad,Precio directo
 D00448,19,La Paz,Lanza,Centro,2026-11-14,Bebidas gaseosas Cocacola 2lt,2 litros,16.0,Botella 2 lt,Bs 8.00/litro equiv.
+D00450,G19,El Alto,Villa Dolores,Villa Dolores,2026-11-15,Pan corriente marraqueta,Unidad,0.8,Unidad,Precio directo
 D00451,G19,El Alto,Villa Dolores,Villa Dolores,2026-11-15,Carne de pollo,Kilogramo,21.0,Kilo,Precio directo
 D00452,G19,El Alto,Villa Dolores,Villa Dolores,2026-11-15,Huevos,Maple,24.9,Maple (30 u.),Cálculo: 25 / 30
 D00453,G19,El Alto,Villa Dolores,Villa Dolores,2026-11-15,Aceite,Litro,19.0,Botella 2 lt,Cálculo: 38 / 2
@@ -615,6 +618,7 @@ D00618,G01,La Paz,Lanza,Centro,2026-11-13,Bebidas gaseosas Cocacola 2lt,2 litros
 D00619,G01,La Paz,Lanza,Centro,2026-11-13,Bebidas gaseosas Cocacola 2lt,2 litros,12.0,Presentación regular de Coca Cola.,Sin  observaciones
 D00620,G01,La Paz,Lanza,Centro,2026-11-13,Bebidas gaseosas Cocacola 2lt,2 litros,12.0,Presentación regular de Coca Cola.,Sin  observaciones
 D00621,G01,La Paz,Lanza,Centro,2026-11-13,Bebidas gaseosas Cocacola 2lt,2 litros,12.0,Presentación regular de Coca Cola.,Sin  observaciones
+D00622,G01,La Paz,Uruguay,14 de Septiembre,2026-11-08,Pan corriente marraqueta,Unidad,0.8,Pan marraqueta regular.,Sin  observaciones
 D00623,G01,La Paz,Uruguay,14 de Septiembre,2026-11-08,Pan corriente marraqueta,Unidad,1.0,Pan marraqueta regular.,Sin  observaciones
 D00624,G01,La Paz,Uruguay,14 de Septiembre,2026-11-08,Pan corriente marraqueta,Unidad,1.0,Pan marraqueta regular.,Sin  observaciones
 D00625,G01,La Paz,Uruguay,14 de Septiembre,2026-11-08,Pan corriente marraqueta,Unidad,1.0,Pan marraqueta regular.,Sin  observaciones
@@ -828,6 +832,10 @@ D00832,G02,La Paz,Campesino,Villa Santa Rosa,2026-11-14,Carne de pollo,Kilogramo
 D00833,G02,La Paz,Campesino,Villa Santa Rosa,2026-11-14,Carne de pollo,Kilogramo,24.0,entero mediano,Ninguna.
 D00834,G02,La Paz,Campesino,Villa Santa Rosa,2026-11-14,Carne de pollo,Kilogramo,25.0,entero mediano,Ninguna.
 D00835,G02,La Paz,Campesino,Villa Santa Rosa,2026-11-14,Carne de pollo,Kilogramo,50.0,entero mediano,Valor atípico: pollo entero (no por kg); revisar
+D00836,G02,La Paz,Campesino,Villa Santa Rosa,2026-11-07,Pan corriente marraqueta,Unidad,0.8,,Ninguna.
+D00837,G02,La Paz,Campesino,Villa Santa Rosa,2026-11-07,Pan corriente marraqueta,Unidad,0.8,,Ninguna.
+D00838,G02,La Paz,Campesino,Villa Santa Rosa,2026-11-07,Pan corriente marraqueta,Unidad,0.8,,Ninguna.
+D00839,G02,La Paz,Campesino,Villa Santa Rosa,2026-11-07,Pan corriente marraqueta,Unidad,0.8,,Ninguna.
 D00840,G02,La Paz,Campesino,Villa Santa Rosa,2026-11-14,Pan corriente marraqueta,Unidad,1.0,,Ninguna.
 D00841,G02,La Paz,Campesino,Villa Santa Rosa,2026-11-14,Pan corriente marraqueta,Unidad,1.0,,Ninguna.
 D00842,G02,La Paz,Campesino,Villa Santa Rosa,2026-11-14,Pan corriente marraqueta,Unidad,1.0,,Ninguna.
@@ -934,6 +942,9 @@ D00942,G02,La Paz,Uruguay,14 de Septiembre,2026-11-07,Carne de pollo,Kilogramo,2
 D00943,G02,La Paz,Uruguay,14 de Septiembre,2026-11-14,Carne de pollo,Kilogramo,22.0,,Ninguna.
 D00944,G02,La Paz,Uruguay,14 de Septiembre,2026-11-14,Carne de pollo,Kilogramo,20.0,,Ninguna.
 D00945,G02,La Paz,Uruguay,14 de Septiembre,2026-11-14,Carne de pollo,Kilogramo,21.8,,Ninguna.
+D00946,G02,La Paz,Uruguay,14 de Septiembre,2026-11-07,Pan corriente marraqueta,Unidad,0.8,,Ninguna.
+D00947,G02,La Paz,Uruguay,14 de Septiembre,2026-11-07,Pan corriente marraqueta,Unidad,0.8,,Ninguna.
+D00948,G02,La Paz,Uruguay,14 de Septiembre,2026-11-07,Pan corriente marraqueta,Unidad,0.8,,Ninguna.
 D00949,G02,La Paz,Uruguay,14 de Septiembre,2026-11-14,Pan corriente marraqueta,Unidad,1.0,,Ninguna.
 D00950,G02,La Paz,Uruguay,14 de Septiembre,2026-11-14,Pan corriente marraqueta,Unidad,1.0,,Ninguna.
 D00951,G02,La Paz,Uruguay,14 de Septiembre,2026-11-14,Pan corriente marraqueta,Unidad,1.0,,Ninguna.
@@ -1401,6 +1412,7 @@ D01412,G3,La Paz,Cementerio General,Callampaya,2026-11-08,Bebidas gaseosas Cocac
 D01413,G3,La Paz,Cementerio General,Callampaya,2026-11-08,Carne de pollo,Kilogramo,19.0,"Sofía, pollo entero.",Ninguna.
 D01414,G3,La Paz,Cementerio General,Callampaya,2026-11-08,Carne de pollo,Kilogramo,18.5,"Sofía, pollo entero.",Ninguna.
 D01415,G3,La Paz,Cementerio General,Callampaya,2026-11-08,Pan corriente marraqueta,Unidad,1.0,Granel,Ninguna.
+D01416,G3,La Paz,Cementerio General,Callampaya,2026-11-08,Pan corriente marraqueta,Unidad,1.5,Granel,Ninguna.
 D01417,G3,La Paz,Cementerio General,Callampaya,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.0,Bolsa,Ninguna.
 D01418,G3,La Paz,Cementerio General,Callampaya,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.5,Bolsa,Ninguna.
 D01419,G3,La Paz,Cementerio General,Callampaya,2026-11-08,Papel higiénico nacional normal,Unidad,2.5,Paquete,Ninguna.
@@ -1492,6 +1504,7 @@ D01504,G3,La Paz,Cementerio General,Callampaya,2026-11-15,Bebidas gaseosas Cocac
 D01505,G3,La Paz,Cementerio General,Callampaya,2026-11-15,Carne de pollo,Kilogramo,20.0,Pollo entero,Ninguna.
 D01506,G3,La Paz,Cementerio General,Callampaya,2026-11-15,Carne de pollo,Kilogramo,19.9,Pollo entero,Ninguna.
 D01507,G3,La Paz,Cementerio General,Callampaya,2026-11-15,Pan corriente marraqueta,Unidad,1.0,Granel,Ninguna.
+D01508,G3,La Paz,Cementerio General,Callampaya,2026-11-15,Pan corriente marraqueta,Unidad,0.8,Granel,Ninguna.
 D01509,G3,La Paz,Cementerio General,Callampaya,2026-11-15,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.0,Bolsa,Ninguna.
 D01510,G3,La Paz,Cementerio General,Callampaya,2026-11-15,Leche pasteurizada (píl bolsa de 1 litro),Litro,9.9,Bolsa,Ninguna.
 D01511,G3,La Paz,Cementerio General,Callampaya,2026-11-15,Papel higiénico nacional normal,Unidad,2.083333333333333,Paquete,Ninguna.
@@ -1675,6 +1688,7 @@ D01696,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-08,Carne de pollo,Kilogra
 D01697,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-08,Carne de pollo,Kilogramo,23.0,"Pollo entero, por kilo",Ninguna.
 D01698,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-08,Pan corriente marraqueta,Unidad,1.0,"Marraqueta corriente, pieza",Ninguna.
 D01699,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-08,Pan corriente marraqueta,Unidad,1.0,"Marraqueta corriente, pieza",Ninguna.
+D01700,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-08,Pan corriente marraqueta,Unidad,0.8,"Marraqueta corriente, pieza",Precio con rebaja por oferta.
 D01701,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.0,"Leche Pil pasteurizada, bolsa de 1 litro",Ninguna.
 D01702,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,9.5,"Leche Pil pasteurizada, bolsa de 1 litro",Ninguna.
 D01703,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.5,"Leche Pil pasteurizada, bolsa de 1 litro",Ninguna.
@@ -1724,6 +1738,7 @@ D01746,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-14,Bebidas gaseosas Cocac
 D01747,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-14,Carne de pollo,Kilogramo,25.0,"Pollo entero, por kilo",Ninguna.
 D01748,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-14,Carne de pollo,Kilogramo,23.0,"Pollo trozado, por kilo",Ninguna.
 D01749,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-14,Carne de pollo,Kilogramo,20.0,"Pollo entero, por kilo",Ninguna.
+D01750,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-14,Pan corriente marraqueta,Unidad,0.8,"Marraqueta corriente, pieza",Ninguna.
 D01751,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-14,Pan corriente marraqueta,Unidad,1.0,"Marraqueta corriente, pieza",Ninguna.
 D01752,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-14,Pan corriente marraqueta,Unidad,1.0,"Marraqueta corriente, pieza",Ninguna.
 D01753,proba1p6g3,La Paz,Miraflores,Miraflores,2026-11-14,Pan corriente marraqueta,Unidad,1.0,"Marraqueta corriente, pieza",Precio con rebaja por oferta.
@@ -1779,6 +1794,7 @@ D01802,proba1p6g3,La Paz,Rodríguez,San Pedro,2026-11-08,Carne de pollo,Kilogram
 D01803,proba1p6g3,La Paz,Rodríguez,San Pedro,2026-11-08,Carne de pollo,Kilogramo,24.0,"Pollo trozado, por kilo",Ninguna.
 D01804,proba1p6g3,La Paz,Rodríguez,San Pedro,2026-11-08,Pan corriente marraqueta,Unidad,1.0,"Marraqueta corriente, pieza",Precio con rebaja por oferta.
 D01805,proba1p6g3,La Paz,Rodríguez,San Pedro,2026-11-08,Pan corriente marraqueta,Unidad,1.0,"Marraqueta corriente, pieza",Ninguna.
+D01806,proba1p6g3,La Paz,Rodríguez,San Pedro,2026-11-08,Pan corriente marraqueta,Unidad,0.8,"Marraqueta corriente, pieza",Ninguna.
 D01807,proba1p6g3,La Paz,Rodríguez,San Pedro,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.0,"Leche Pil pasteurizada, bolsa de 1 litro",Ninguna.
 D01808,proba1p6g3,La Paz,Rodríguez,San Pedro,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.0,"Leche Pil pasteurizada, bolsa de 1 litro",Ninguna.
 D01809,proba1p6g3,La Paz,Rodríguez,San Pedro,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.0,"Leche Pil pasteurizada, bolsa de 1 litro",Ninguna.
@@ -1935,6 +1951,7 @@ D01959,proba1p6g3,La Paz,Lanza,Centro,2026-11-14,Carne de pollo,Kilogramo,23.0,"
 D01960,proba1p6g3,La Paz,Lanza,Centro,2026-11-14,Carne de pollo,Kilogramo,23.0,"Pollo entero, por kilo",Ninguna.
 D01961,proba1p6g3,La Paz,Lanza,Centro,2026-11-14,Carne de pollo,Kilogramo,23.0,"Pollo entero, por kilo",Ninguna.
 D01962,proba1p6g3,La Paz,Lanza,Centro,2026-11-14,Pan corriente marraqueta,Unidad,1.0,"Marraqueta corriente, pieza",Ninguna.
+D01963,proba1p6g3,La Paz,Lanza,Centro,2026-11-14,Pan corriente marraqueta,Unidad,0.8,"Marraqueta corriente, pieza",Ninguna.
 D01964,proba1p6g3,La Paz,Lanza,Centro,2026-11-14,Pan corriente marraqueta,Unidad,1.0,"Marraqueta corriente, pieza",Ninguna.
 D01965,proba1p6g3,La Paz,Lanza,Centro,2026-11-14,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.5,"Leche Pil pasteurizada, bolsa de 1 litro",Ninguna.
 D01966,proba1p6g3,La Paz,Lanza,Centro,2026-11-14,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.0,"Leche Pil pasteurizada, bolsa de 1 litro",Ninguna.
@@ -2042,6 +2059,10 @@ D02067,G5,La Paz,Lanza,Centro,2026-11-15,Carne de pollo,Kilogramo,20.0,pollo sof
 D02068,G5,La Paz,Lanza,Centro,2026-11-15,Carne de pollo,Kilogramo,20.0,pollo sofia,Ninguna.
 D02069,G5,La Paz,Lanza,Centro,2026-11-15,Carne de pollo,Kilogramo,18.0,pollo sofia,Ninguna.
 D02070,G5,La Paz,Lanza,Centro,2026-11-15,Carne de pollo,Kilogramo,20.0,pollo sofia,Ninguna.
+D02071,G5,La Paz,Lanza,Centro,2026-11-15,Pan corriente marraqueta,Unidad,0.8,marraqueta,Ninguna.
+D02072,G5,La Paz,Lanza,Centro,2026-11-15,Pan corriente marraqueta,Unidad,0.8,marraqueta,Ninguna.
+D02073,G5,La Paz,Lanza,Centro,2026-11-15,Pan corriente marraqueta,Unidad,0.8,marraqueta,Ninguna.
+D02074,G5,La Paz,Lanza,Centro,2026-11-15,Pan corriente marraqueta,Unidad,0.8,marraqueta,Ninguna.
 D02075,G5,La Paz,Lanza,Centro,2026-11-15,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.0,pil,Ninguna.
 D02076,G5,La Paz,Lanza,Centro,2026-11-15,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.0,pil,Ninguna.
 D02077,G5,La Paz,Lanza,Centro,2026-11-15,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.0,pil,Ninguna.
@@ -2110,7 +2131,10 @@ D02139,G5,La Paz,Los Pinos,Los Pinos,2026-11-14,Carne de pollo,Kilogramo,20.5,Po
 D02140,G5,La Paz,Los Pinos,Los Pinos,2026-11-14,Carne de pollo,Kilogramo,19.0,Pollo entero oferta,Puesto pollos 4
 D02141,G5,La Paz,Los Pinos,Los Pinos,2026-11-14,Carne de pollo,Kilogramo,21.0,Pollo seleccionado limpio,Friales avícola 1
 D02142,G5,La Paz,Los Pinos,Los Pinos,2026-11-14,Carne de pollo,Kilogramo,20.0,Pollo entero fresco,Puesto pollos 5
+D02143,G5,La Paz,Los Pinos,Los Pinos,2026-11-14,Pan corriente marraqueta,Unidad,0.8,Marraqueta tradicional,Puesto pan 1
+D02144,G5,La Paz,Los Pinos,Los Pinos,2026-11-14,Pan corriente marraqueta,Unidad,0.8,Marraqueta tradicional,Puesto pan 2
 D02145,G5,La Paz,Los Pinos,Los Pinos,2026-11-14,Pan corriente marraqueta,Unidad,1.0,Marraqueta grande en tienda,Tienda barrio 1
+D02146,G5,La Paz,Los Pinos,Los Pinos,2026-11-14,Pan corriente marraqueta,Unidad,0.8,Marraqueta tradicional,Puesto pan 3
 D02147,G5,La Paz,Los Pinos,Los Pinos,2026-11-14,Pan corriente marraqueta,Unidad,1.0,Marraqueta en tienda externa,Tienda barrio 2
 D02148,G5,La Paz,Los Pinos,Los Pinos,2026-11-14,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.0,Leche entera PIL bolsa,Agencia lácteos 1
 D02149,G5,La Paz,Los Pinos,Los Pinos,2026-11-14,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.5,Leche entera PIL bolsa,Tienda abarrotes 1
@@ -2415,6 +2439,10 @@ D02447,proba1p2g5,El Alto,San José,Ciudad Satélite,2026-11-15,Mantequilla pil 
 D02448,proba1p2g5,El Alto,San José,Ciudad Satélite,2026-11-15,Manzana roja,Unidad,5.0,Grande,Ninguna
 D02449,proba1p2g5,El Alto,San José,Ciudad Satélite,2026-11-15,Manzana roja,Unidad,5.0,Grande,Ninguna
 D02450,proba1p2g5,El Alto,San José,Ciudad Satélite,2026-11-15,Manzana roja,Unidad,5.0,Grande,Ninguna
+D02451,proba1p2g5,El Alto,San José,Ciudad Satélite,2026-11-15,Pan corriente marraqueta,Unidad,0.8,Marraqueta,Ninguna
+D02452,proba1p2g5,El Alto,San José,Ciudad Satélite,2026-11-15,Pan corriente marraqueta,Unidad,0.8,Marraqueta,Ninguna
+D02453,proba1p2g5,El Alto,San José,Ciudad Satélite,2026-11-15,Pan corriente marraqueta,Unidad,0.8,Marraqueta,Ninguna
+D02454,proba1p2g5,El Alto,San José,Ciudad Satélite,2026-11-15,Pan corriente marraqueta,Unidad,0.8,Marraqueta,Ninguna
 D02455,proba1p2g5,El Alto,San José,Ciudad Satélite,2026-11-15,Papa,Arroba,152.14523544,,Ninguna
 D02456,proba1p2g5,El Alto,San José,Ciudad Satélite,2026-11-15,Papa,Arroba,126.7876962,,Ninguna
 D02457,proba1p2g5,El Alto,San José,Ciudad Satélite,2026-11-15,Papa,Arroba,152.14523544,,Ninguna
@@ -2653,6 +2681,16 @@ D02689,proba1_g5_par6,La Paz,Obrajes,Obrajes,2026-11-14,Manzana roja,Unidad,5.0,
 D02690,proba1_g5_par6,La Paz,Obrajes,Obrajes,2026-11-14,Manzana roja,Unidad,5.0,Roja,Ninguna
 D02691,proba1_g5_par6,La Paz,Obrajes,Obrajes,2026-11-14,Manzana roja,Unidad,5.0,Roja,Ninguna
 D02692,proba1_g5_par6,La Paz,Obrajes,Obrajes,2026-11-14,Manzana roja,Unidad,5.0,Roja,Ninguna
+D02693,proba1_g5_par6,El Alto,San José,Ciudad Satélite,2026-11-13,Pan corriente marraqueta,Unidad,0.8,,Ninguna
+D02694,proba1_g5_par6,El Alto,San José,Ciudad Satélite,2026-11-07,Pan corriente marraqueta,Unidad,0.8,,Ninguna
+D02695,proba1_g5_par6,El Alto,San José,Ciudad Satélite,2026-11-07,Pan corriente marraqueta,Unidad,0.8,,Ninguna
+D02696,proba1_g5_par6,El Alto,San José,Ciudad Satélite,2026-11-07,Pan corriente marraqueta,Unidad,0.8,,Ninguna
+D02697,proba1_g5_par6,El Alto,San José,Ciudad Satélite,2026-11-07,Pan corriente marraqueta,Unidad,0.8,,Ninguna
+D02698,proba1_g5_par6,El Alto,San José,Ciudad Satélite,2026-11-14,Pan corriente marraqueta,Unidad,0.8,,Ninguna
+D02699,proba1_g5_par6,El Alto,San José,Ciudad Satélite,2026-11-14,Pan corriente marraqueta,Unidad,0.8,,Ninguna
+D02700,proba1_g5_par6,La Paz,Miraflores,Miraflores,2026-11-14,Pan corriente marraqueta,Unidad,0.8,,Ninguna
+D02701,proba1_g5_par6,La Paz,Miraflores,Miraflores,2026-11-14,Pan corriente marraqueta,Unidad,0.8,,Ninguna
+D02702,proba1_g5_par6,La Paz,Miraflores,Miraflores,2026-11-14,Pan corriente marraqueta,Unidad,0.8,,Ninguna
 D02703,proba1_g5_par6,La Paz,Miraflores,Miraflores,2026-11-07,Pan corriente marraqueta,Unidad,1.0,,Ninguna
 D02704,proba1_g5_par6,La Paz,Miraflores,Miraflores,2026-11-07,Pan corriente marraqueta,Unidad,1.0,,Ninguna
 D02705,proba1_g5_par6,La Paz,Miraflores,Miraflores,2026-11-07,Pan corriente marraqueta,Unidad,1.0,,Ninguna
@@ -2786,7 +2824,9 @@ D02832,670,La Paz,Los Pinos,Los Pinos,2026-11-14,Arroz,Kilogramo,14.0,Arroz blan
 D02833,670,La Paz,Los Pinos,Los Pinos,2026-11-14,Arroz,Kilogramo,15.0,Arroz blanco por kg,Ninguna.
 D02834,670,La Paz,Los Pinos,Los Pinos,2026-11-14,Arroz,Kilogramo,14.5,Arroz blanco por kg,Ninguna.
 D02835,670,La Paz,Los Pinos,Los Pinos,2026-11-14,Arroz,Kilogramo,15.0,Arroz blanco por kg,Ninguna.
+D02836,670,La Paz,Los Pinos,Los Pinos,2026-11-14,Pan corriente marraqueta,Unidad,0.8,Marraqueta por unidad,Ninguna.
 D02837,670,La Paz,Los Pinos,Los Pinos,2026-11-14,Pan corriente marraqueta,Unidad,1.0,Marraqueta por unidad,Ninguna.
+D02838,670,La Paz,Los Pinos,Los Pinos,2026-11-14,Pan corriente marraqueta,Unidad,0.8,Marraqueta por unidad,Ninguna.
 D02839,670,La Paz,Los Pinos,Los Pinos,2026-11-14,Pan corriente marraqueta,Unidad,1.0,Marraqueta por unidad,Ninguna.
 D02840,670,La Paz,Los Pinos,Los Pinos,2026-11-14,Azúcar,Kilogramo,7.716169999999999,Azúcar blanca por libra,Ninguna.
 D02841,670,La Paz,Los Pinos,Los Pinos,2026-11-14,Azúcar,Kilogramo,8.157093999999999,Azúcar blanca por libra,Ninguna.
@@ -2800,6 +2840,9 @@ D02848,670,La Paz,Villa Dolores,Villa Dolores,2026-11-15,Carne de pollo,Kilogram
 D02849,670,La Paz,Villa Dolores,Villa Dolores,2026-11-15,Carne de pollo,Kilogramo,19.0,Pollo entero,Ninguna.
 D02850,670,La Paz,Villa Dolores,Villa Dolores,2026-11-15,Carne de pollo,Kilogramo,20.0,Pollo entero,Ninguna.
 D02851,670,La Paz,Villa Dolores,Villa Dolores,2026-11-15,Pan corriente marraqueta,Unidad,1.0,Marraqueta por unidad,Ninguna.
+D02852,670,La Paz,Villa Dolores,Villa Dolores,2026-11-15,Pan corriente marraqueta,Unidad,0.8,Marraqueta por unidad,Ninguna.
+D02853,670,La Paz,Villa Dolores,Villa Dolores,2026-11-15,Pan corriente marraqueta,Unidad,0.8,Marraqueta por unidad,Ninguna.
+D02854,670,La Paz,Villa Dolores,Villa Dolores,2026-11-15,Pan corriente marraqueta,Unidad,0.8,Marraqueta por unidad,Ninguna.
 D02855,670,La Paz,Villa Dolores,Villa Dolores,2026-11-15,Leche pasteurizada (píl bolsa de 1 litro),Litro,7.5,Leche PIL en bolsa de 1 L,Ninguna.
 D02856,670,La Paz,Villa Dolores,Villa Dolores,2026-11-15,Leche pasteurizada (píl bolsa de 1 litro),Litro,9.5,Leche PIL en bolsa de 1 L,Ninguna.
 D02857,670,La Paz,Villa Dolores,Villa Dolores,2026-11-15,Leche pasteurizada (píl bolsa de 1 litro),Litro,8.5,Leche PIL en bolsa de 1 L,Ninguna.
@@ -2922,6 +2965,9 @@ D02973,670,El Alto,San José,Ciudad Satélite,2026-11-14,Huevos,Maple,33.0,,Ning
 D02974,670,El Alto,San José,Ciudad Satélite,2026-11-14,Huevos,Maple,30.0,,Ninguna.
 D02975,670,El Alto,San José,Ciudad Satélite,2026-11-14,Pan corriente marraqueta,Unidad,1.0,Marraqueta,Ninguna.
 D02976,670,El Alto,San José,Ciudad Satélite,2026-11-14,Pan corriente marraqueta,Unidad,1.0,Marraqueta,Ninguna.
+D02977,670,El Alto,San José,Ciudad Satélite,2026-11-14,Pan corriente marraqueta,Unidad,0.8,Marraqueta,Ninguna.
+D02978,670,El Alto,San José,Ciudad Satélite,2026-11-14,Pan corriente marraqueta,Unidad,0.8,Marraqueta,Ninguna.
+D02979,670,El Alto,San José,Ciudad Satélite,2026-11-14,Pan corriente marraqueta,Unidad,0.7,Marraqueta,Ninguna.
 D02980,670,El Alto,San José,Ciudad Satélite,2026-11-14,Arroz,Kilogramo,14.5,Arroz blanco por kg,Ninguna.
 D02981,670,El Alto,San José,Ciudad Satélite,2026-11-14,Almuerzo,Unidad,14.0,Menú del día,Ninguna.
 D02982,670,El Alto,San José,Ciudad Satélite,2026-11-14,Almuerzo,Unidad,16.0,Menú del día,Ninguna.
@@ -3198,6 +3244,7 @@ D03252,proba1p1g69,El Alto,Campesino,Villa Santa Rosa,2026-11-14,Pan corriente m
 D03253,proba1p1g69,El Alto,Campesino,Villa Santa Rosa,2026-11-14,Pan corriente marraqueta,Unidad,1.0,,Ninguna
 D03254,proba1p1g69,El Alto,Campesino,Villa Santa Rosa,2026-11-14,Pan corriente marraqueta,Unidad,1.0,,Ninguna
 D03255,proba1p1g69,El Alto,Campesino,Villa Santa Rosa,2026-11-14,Pan corriente marraqueta,Unidad,1.0,,Ninguna
+D03256,proba1p1g69,El Alto,Campesino,Villa Santa Rosa,2026-11-14,Pan corriente marraqueta,Unidad,0.8,,Ninguna
 D03257,proba1p1g69,La Paz,Obrajes,Obrajes,2026-11-14,Papa,Arroba,152.14523544,,Ninguna
 D03258,proba1p1g69,La Paz,Obrajes,Obrajes,2026-11-07,Papa,Arroba,152.14523544,,Ninguna
 D03259,proba1p1g69,La Paz,Obrajes,Obrajes,2026-11-07,Papa,Arroba,177.50277468,,Ninguna
@@ -3267,6 +3314,7 @@ D03322,proba1p1g6,La Paz,Irpavi,Irpavi,2026-11-13,Mantequilla pil 200gr,200 gram
 D03323,proba1p1g6,La Paz,Irpavi,Irpavi,2026-11-13,Almuerzo,Unidad,21.0,Almuerzo completo (sopa y segundo),Cotización en comedores del mercado (rango Bs 20-25)
 D03324,proba1p1g6,La Paz,Irpavi,Irpavi,2026-11-13,Carne de res sin hueso,Kilogramo,83.0,Pulpa / corte corriente,Precio vigente en friales del sector (rango Bs 80-84)
 D03325,proba1p1g6,La Paz,Irpavi,Irpavi,2026-11-13,Carne de pollo,Kilogramo,22.5,Pollo entero fresco,"Fluctúa entre Bs 22,50 y Bs 23,50 en puestos del mercado"
+D03326,proba1p1g6,La Paz,Irpavi,Irpavi,2026-11-13,Pan corriente marraqueta,Unidad,0.5,Marraqueta tradicional,Precio regulado por unidad
 D03327,proba1p1g6,La Paz,Irpavi,Irpavi,2026-11-13,Leche pasteurizada (píl bolsa de 1 litro),Litro,9.5,PIL bolsa 1 litro (natural/enriquecida),"Venta en tiendas de barrio y lácteos (Bs 9-9,50)"
 D03328,proba1p1g6,La Paz,Irpavi,Irpavi,2026-11-13,Papel higiénico nacional normal,Unidad,2.5,Rollo individual nacional normal,Venta al detalle en abarrotes del sector
 D03329,proba1p1g6,La Paz,Irpavi,Irpavi,2026-11-13,Huevos,Maple,37.5,Huevo de gallina mediano,Equivalente unitario (maple de 30 unid. ~Bs 36-37)
@@ -3281,6 +3329,7 @@ D03337,proba1p1g6,La Paz,Irpavi,Irpavi,2026-11-13,Mantequilla pil 200gr,200 gram
 D03338,proba1p1g6,La Paz,Rodríguez,San Pedro,2026-11-15,Almuerzo,Unidad,20.0,Almuerzo completo (sopa y segundo),Cotización en pensiones y comedores del sector (rango Bs 18-22)
 D03339,proba1p1g6,La Paz,Rodríguez,San Pedro,2026-11-15,Carne de res sin hueso,Kilogramo,80.0,Pulpa / corte corriente,Precio vigente en friales de la zona
 D03340,proba1p1g6,La Paz,Rodríguez,San Pedro,2026-11-15,Carne de pollo,Kilogramo,22.5,Pollo entero fresco,Fluctúa entre Bs 22 y Bs 23 en puestos del mercado
+D03341,proba1p1g6,La Paz,Rodríguez,San Pedro,2026-11-15,Pan corriente marraqueta,Unidad,0.5,Marraqueta tradicional,Precio regulado por unidad
 D03342,proba1p1g6,La Paz,Rodríguez,San Pedro,2026-11-15,Leche pasteurizada (píl bolsa de 1 litro),Litro,9.5,PIL bolsa 1 litro (natural/enriquecida),Venta en tiendas de barrio y lácteos (Bs 9-9.50)
 D03343,proba1p1g6,La Paz,Rodríguez,San Pedro,2026-11-15,Papel higiénico nacional normal,Unidad,2.5,Rollo individual nacional normal,Venta al detalle en abarrotes
 D03344,proba1p1g6,La Paz,Rodríguez,San Pedro,2026-11-15,Huevos,Maple,36.0,Huevo de gallina mediano,Equivalente unitario (maple de 30 unid. ~Bs 34-36)
@@ -3674,6 +3723,10 @@ D03737,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-08,Bebidas gaseosa
 D03738,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-08,Bebidas gaseosas Cocacola 2lt,2 litros,15.5,Botella de plastico N Retornable,Caserita mañuda
 D03739,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-08,Bebidas gaseosas Cocacola 2lt,2 litros,13.0,Botella de plastico Retornable,Temp ambiente
 D03740,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-08,Bebidas gaseosas Cocacola 2lt,2 litros,13.5,Botella de plastico Retornable,Temp ambiente
+D03741,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-08,Pan corriente marraqueta,Unidad,0.8,"Fresco, bueno no mucho",Me riñio la case(No preguntes *****)
+D03742,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-08,Pan corriente marraqueta,Unidad,0.7,"Fresco, bueno no mucho",Le llegaba por decir humo de los autos
+D03743,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-08,Pan corriente marraqueta,Unidad,0.8,"Fresco, bueno no mucho",Cubierto con una manta
+D03744,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-08,Pan corriente marraqueta,Unidad,0.9,Crocante ,Es tipo una panaderia local
 D03745,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-08,Carne de pollo,Kilogramo,18.5,No es guardado,Es por parte de una caserita
 D03746,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-08,Carne de pollo,Kilogramo,16.0,Una decenta cantidad,Parece tener un tono algo tosco
 D03747,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-08,Carne de pollo,Kilogramo,20.0,Mas cantidad,En si no parece natural…
@@ -3723,6 +3776,9 @@ D03790,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-08,Bebidas gaseosas Cocacol
 D03791,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-08,Carne de pollo,Kilogramo,17.5,Pollo entero,Pollo de tamaño regular y aspecto fresco
 D03792,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-08,Carne de pollo,Kilogramo,20.0,Pollo entero,Tiene buena cantidad de carne y tamaño considerable
 D03793,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-08,Carne de pollo,Kilogramo,22.0,Pollo entero,Se observa un pollo de mayor tamaño y buena presentación
+D03794,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-08,Pan corriente marraqueta,Unidad,0.85,Marraqueta corriente,"Pan fresco, aunque de tamaño algo pequeño"
+D03795,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-08,Pan corriente marraqueta,Unidad,0.95,Marraqueta corriente,Tiene una textura crocante y buena presentación
+D03796,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-08,Pan corriente marraqueta,Unidad,1.1,Marraqueta corriente,Es de mayor tamaño y parece recién horneado
 D03797,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.0,Leche pasteurizada,Bolsa bien sellada y con fecha vigente
 D03798,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.0,Leche pasteurizada,Producto de agencia con buena presentación
 D03799,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,12.0,Leche pasteurizada,Se encuentra en un puesto de venta y está bien conservada
@@ -3762,6 +3818,9 @@ D03832,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-08,Bebidas gaseosas Cocacol
 D03833,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-08,Carne de pollo,Kilogramo,16.5,Pollo entero,Pollo entero de tamaño regular
 D03834,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-08,Carne de pollo,Kilogramo,19.0,Pollo entero,Tiene una cantidad considerable de carne
 D03835,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-08,Carne de pollo,Kilogramo,20.5,Pollo entero,Pollo de buen tamaño y apariencia fresca
+D03836,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-08,Pan corriente marraqueta,Unidad,0.7,Marraqueta corriente,"Marraqueta pequeña, pero recién preparada"
+D03837,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-08,Pan corriente marraqueta,Unidad,0.8,Marraqueta corriente,Pan de textura crocante y tamaño regular
+D03838,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-08,Pan corriente marraqueta,Unidad,0.9,Marraqueta corriente,Tiene un tamaño más grande y buena presentación
 D03839,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.0,Leche pasteurizada,Producto sellado y de presentación sencilla
 D03840,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.0,Leche pasteurizada,Leche de marca conocida y envase en buen estado
 D03841,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,12.0,Leche pasteurizada,Se encuentra bien conservada y con fecha vigente
@@ -3800,6 +3859,10 @@ D03873,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-13,Bebidas gaseosa
 D03874,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-13,Bebidas gaseosas Cocacola 2lt,2 litros,15.5,Botella de plastico N Retornable,Caserita mañuda
 D03875,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-13,Bebidas gaseosas Cocacola 2lt,2 litros,13.0,Botella de plastico Retornable,Temp ambiente
 D03876,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-13,Bebidas gaseosas Cocacola 2lt,2 litros,13.5,Botella de plastico Retornable,Temp ambiente
+D03877,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-13,Pan corriente marraqueta,Unidad,0.8,"Fresco, bueno no mucho",Me riñio la case(Otra vez)
+D03878,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-13,Pan corriente marraqueta,Unidad,0.7,"Fresco, bueno no mucho",Le llegaba por decir humo de los autos
+D03879,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-13,Pan corriente marraqueta,Unidad,0.8,"Fresco, bueno no mucho",Cubierto con una manta
+D03880,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-13,Pan corriente marraqueta,Unidad,0.9,Crocante ,Es tipo una panaderia local
 D03881,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-13,Carne de pollo,Kilogramo,18.5,No es guardado,Es por parte de una caserita
 D03882,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-13,Carne de pollo,Kilogramo,16.0,Una decenta cantidad,Parece tener un tono algo tosco
 D03883,proba1p1g8,El Alto,Villa Dolores,Villa Dolores,2026-11-13,Carne de pollo,Kilogramo,15.0,Una decenta cantidad,Parece tener un tono algo tosco
@@ -3853,6 +3916,9 @@ D03930,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-13,Bebidas gaseosas Cocacol
 D03931,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-13,Carne de pollo,Kilogramo,17.5,Pollo entero,El pollo viene sin demasiados restos de plumas
 D03932,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-13,Carne de pollo,Kilogramo,20.0,Pollo entero,Se vende por pieza y se pesa antes de entregar
 D03933,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-13,Carne de pollo,Kilogramo,22.0,Pollo entero,La caserita permite escoger la pieza
+D03934,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-13,Pan corriente marraqueta,Unidad,0.85,Marraqueta corriente,El pan tiene una forma algo irregular
+D03935,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-13,Pan corriente marraqueta,Unidad,0.95,Marraqueta corriente,Se vende en una canasta junto a otros panes
+D03936,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-13,Pan corriente marraqueta,Unidad,1.1,Marraqueta corriente,La superficie del pan tiene un tono dorado
 D03937,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-13,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.0,Leche pasteurizada,La bolsa viene con información de fabricación
 D03938,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-13,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.0,Leche pasteurizada,Se encuentra en un refrigerador del comercio
 D03939,proba1p1g8,La Paz,Los Pinos,Los Pinos,2026-11-13,Leche pasteurizada (píl bolsa de 1 litro),Litro,12.0,Leche pasteurizada,La presentación es fácil de transportar
@@ -3892,6 +3958,9 @@ D03972,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-13,Bebidas gaseosas Cocacol
 D03973,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-13,Carne de pollo,Kilogramo,16.5,Pollo entero,La piel del pollo tiene una apariencia uniforme
 D03974,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-13,Carne de pollo,Kilogramo,19.0,Pollo entero,Se encuentra entero y sin cortes adicionales
 D03975,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-13,Carne de pollo,Kilogramo,20.5,Pollo entero,El vendedor entrega el pollo en una bolsa
+D03976,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-13,Pan corriente marraqueta,Unidad,0.7,Marraqueta corriente,El pan tiene una corteza algo gruesa
+D03977,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-13,Pan corriente marraqueta,Unidad,0.8,Marraqueta corriente,Se encuentra colocado en una bandeja
+D03978,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-13,Pan corriente marraqueta,Unidad,0.9,Marraqueta corriente,Tiene una forma más alargada de lo habitual
 D03979,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-13,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.0,Leche pasteurizada,La bolsa tiene el logotipo de la empresa
 D03980,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-13,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.0,Leche pasteurizada,Se vende directamente desde una tienda de barrio
 D03981,proba1p1g8,La Paz,Sopocachi,Sopocachi,2026-11-13,Leche pasteurizada (píl bolsa de 1 litro),Litro,12.0,Leche pasteurizada,El producto tiene una fecha de vencimiento visible
@@ -4117,6 +4186,7 @@ D04200,proba1p6g8,El Alto,Villa Dolores,Villa Dolores,2026-11-14,Mantequilla pil
 D04201,proba1p6g8,El Alto,Villa Dolores,Villa Dolores,2026-11-14,Pan corriente marraqueta,Unidad,1.0,De hoy,Ninguna.
 D04202,proba1p6g8,El Alto,Villa Dolores,Villa Dolores,2026-11-14,Pan corriente marraqueta,Unidad,1.0,De hoy,Ninguna.
 D04203,proba1p6g8,El Alto,Villa Dolores,Villa Dolores,2026-11-14,Pan corriente marraqueta,Unidad,1.0,De hoy,Ninguna.
+D04204,proba1p6g8,El Alto,Villa Dolores,Villa Dolores,2026-11-14,Pan corriente marraqueta,Unidad,0.8,De hoy,Ninguna.
 D04205,proba1p6g8,El Alto,Villa Dolores,Villa Dolores,2026-11-14,Huevos,Maple,30.0,Mediano,Ninguna.
 D04206,proba1p6g8,El Alto,Villa Dolores,Villa Dolores,2026-11-14,Huevos,Maple,21.0,Mediano,Ninguna.
 D04207,proba1p6g8,El Alto,Villa Dolores,Villa Dolores,2026-11-14,Huevos,Maple,30.0,Mediano,Ninguna.
@@ -4393,6 +4463,7 @@ D04478,G04,La Paz,Sopocachi,Sopocachi,2026-11-08,Pan corriente marraqueta,Unidad
 D04479,G04,La Paz,Sopocachi,Sopocachi,2026-11-08,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
 D04480,G04,La Paz,Sopocachi,Sopocachi,2026-11-08,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
 D04481,G04,La Paz,Sopocachi,Sopocachi,2026-11-08,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
+D04482,G04,La Paz,Sopocachi,Sopocachi,2026-11-08,Pan corriente marraqueta,Unidad,1.2,No,pan casero
 D04483,G04,La Paz,Sopocachi,Sopocachi,2026-11-08,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
 D04484,G04,La Paz,Sopocachi,Sopocachi,2026-11-08,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
 D04485,G04,La Paz,Sopocachi,Sopocachi,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.0,No,Ninguna.
@@ -4545,11 +4616,14 @@ D04631,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Carne de pollo,Kilogramo,21.0,N
 D04632,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Carne de pollo,Kilogramo,21.5,No,Ninguna.
 D04633,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Carne de pollo,Kilogramo,22.0,No,Ninguna.
 D04634,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Carne de pollo,Kilogramo,20.0,No,Ninguna.
+D04635,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Pan corriente marraqueta,Unidad,0.8,No,Ninguna.
 D04636,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
 D04637,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
+D04638,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Pan corriente marraqueta,Unidad,1.2,No,Pan Casero
 D04639,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
 D04640,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
 D04641,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
+D04642,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Pan corriente marraqueta,Unidad,1.2,No,es pan casero
 D04643,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
 D04644,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
 D04645,G04,La Paz,Sopocachi,Sopocachi,2026-11-15,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.0,No,Ninguna.
@@ -4702,11 +4776,14 @@ D04791,G04,La Paz,Haití,Miraflores,2026-11-13,Carne de pollo,Kilogramo,19.0,No,
 D04792,G04,La Paz,Haití,Miraflores,2026-11-13,Carne de pollo,Kilogramo,18.0,No,Ninguna.
 D04793,G04,La Paz,Haití,Miraflores,2026-11-13,Carne de pollo,Kilogramo,19.0,No,Ninguna.
 D04794,G04,La Paz,Haití,Miraflores,2026-11-13,Carne de pollo,Kilogramo,19.0,No,Ninguna.
+D04795,G04,La Paz,Haití,Miraflores,2026-11-13,Pan corriente marraqueta,Unidad,0.8,No,Ninguna.
 D04796,G04,La Paz,Haití,Miraflores,2026-11-13,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
 D04797,G04,La Paz,Haití,Miraflores,2026-11-13,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
 D04798,G04,La Paz,Haití,Miraflores,2026-11-13,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
 D04799,G04,La Paz,Haití,Miraflores,2026-11-13,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
+D04800,G04,La Paz,Haití,Miraflores,2026-11-13,Pan corriente marraqueta,Unidad,0.8,No,Ninguna.
 D04801,G04,La Paz,Haití,Miraflores,2026-11-13,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
+D04802,G04,La Paz,Haití,Miraflores,2026-11-13,Pan corriente marraqueta,Unidad,0.8,No,Ninguna.
 D04803,G04,La Paz,Haití,Miraflores,2026-11-13,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
 D04804,G04,La Paz,Haití,Miraflores,2026-11-13,Pan corriente marraqueta,Unidad,1.0,No,Ninguna.
 D04805,G04,La Paz,Haití,Miraflores,2026-11-13,Leche pasteurizada (píl bolsa de 1 litro),Litro,9.0,No,Ninguna.
@@ -5685,6 +5762,9 @@ D05777,G07,La Paz,Uruguay,14 de Septiembre,2026-11-14,Bebidas gaseosas Cocacola 
 D05778,G07,La Paz,Uruguay,14 de Septiembre,2026-11-14,Carne de pollo,Kilogramo,17.0,pio rico,sin menudencia
 D05779,G07,La Paz,Uruguay,14 de Septiembre,2026-11-14,Carne de pollo,Kilogramo,18.0,pio rico,sin menudencia
 D05780,G07,La Paz,Uruguay,14 de Septiembre,2026-11-14,Carne de pollo,Kilogramo,20.0,imba,sin menudencia
+D05781,G07,La Paz,Uruguay,14 de Septiembre,2026-11-14,Pan corriente marraqueta,Unidad,0.8,marraqueta y sarnita,Ninguna.
+D05782,G07,La Paz,Uruguay,14 de Septiembre,2026-11-14,Pan corriente marraqueta,Unidad,0.8,marraqueta y sarnita,Ninguna.
+D05783,G07,La Paz,Uruguay,14 de Septiembre,2026-11-14,Pan corriente marraqueta,Unidad,0.8,marraqueta y sarnita,Ninguna.
 D05784,G07,La Paz,Uruguay,14 de Septiembre,2026-11-14,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.0,leche entera,Ninguna.
 D05785,G07,La Paz,Uruguay,14 de Septiembre,2026-11-14,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.0,leche entera,Ninguna.
 D05786,G07,La Paz,Uruguay,14 de Septiembre,2026-11-14,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.0,leche entera,Ninguna.
@@ -5735,6 +5815,9 @@ D05830,G09,La Paz,Cementerio General,Callampaya,2026-11-08,Carne de pollo,Kilogr
 D05831,G09,La Paz,Cementerio General,Callampaya,2026-11-08,Carne de pollo,Kilogramo,17.5,Kilo de pollo,Ninguna.
 D05832,G09,La Paz,Cementerio General,Callampaya,2026-11-08,Carne de pollo,Kilogramo,17.0,Kilo de pollo,Ninguna.
 D05833,G09,La Paz,Cementerio General,Callampaya,2026-11-08,Pan corriente marraqueta,Unidad,1.0,1 Pan ,Ninguna.
+D05834,G09,La Paz,Cementerio General,Callampaya,2026-11-08,Pan corriente marraqueta,Unidad,0.8,1 Pan ,Ninguna.
+D05835,G09,La Paz,Cementerio General,Callampaya,2026-11-08,Pan corriente marraqueta,Unidad,0.8,1 Pan ,Ninguna.
+D05836,G09,La Paz,Cementerio General,Callampaya,2026-11-08,Pan corriente marraqueta,Unidad,0.8,1 Pan ,Ninguna.
 D05837,G09,La Paz,Cementerio General,Callampaya,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.8,Leche Pil de 900 ml,Ninguna.
 D05838,G09,La Paz,Cementerio General,Callampaya,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,9.9,Leche Pil de 900 ml,Ninguna.
 D05839,G09,La Paz,Cementerio General,Callampaya,2026-11-08,Leche pasteurizada (píl bolsa de 1 litro),Litro,9.5,Leche Pil de 900 ml,Ninguna.
@@ -5792,7 +5875,9 @@ D05894,G09,La Paz,Cementerio General,Callampaya,2026-11-15,Carne de pollo,Kilogr
 D05895,G09,La Paz,Cementerio General,Callampaya,2026-11-15,Carne de pollo,Kilogramo,22.0,Kilo de pollo,Ninguna.
 D05896,G09,La Paz,Cementerio General,Callampaya,2026-11-15,Carne de pollo,Kilogramo,21.0,Kilo de pollo,Ninguna.
 D05897,G09,La Paz,Cementerio General,Callampaya,2026-11-15,Carne de pollo,Kilogramo,20.0,Kilo de pollo,Ninguna.
+D05898,G09,La Paz,Cementerio General,Callampaya,2026-11-15,Pan corriente marraqueta,Unidad,0.8,1 Pan ,Ninguna.
 D05899,G09,La Paz,Cementerio General,Callampaya,2026-11-15,Pan corriente marraqueta,Unidad,1.0,1 Pan ,Ninguna.
+D05900,G09,La Paz,Cementerio General,Callampaya,2026-11-15,Pan corriente marraqueta,Unidad,0.8,1 Pan ,Ninguna.
 D05901,G09,La Paz,Cementerio General,Callampaya,2026-11-15,Pan corriente marraqueta,Unidad,1.0,1 Pan ,Ninguna.
 D05902,G09,La Paz,Cementerio General,Callampaya,2026-11-15,Leche pasteurizada (píl bolsa de 1 litro),Litro,11.0,Leche Pil de 900 ml,Ninguna.
 D05903,G09,La Paz,Cementerio General,Callampaya,2026-11-15,Leche pasteurizada (píl bolsa de 1 litro),Litro,10.0,Leche Pil de 900 ml,Ninguna.
