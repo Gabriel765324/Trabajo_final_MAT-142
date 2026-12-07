@@ -19,11 +19,11 @@ q1 = precios.groupby(clave_grupo).transform(lambda s: s.quantile(0.25))
 q3 = precios.groupby(clave_grupo).transform(lambda s: s.quantile(0.75))
 riq = q3 - q1
 #Se definen los límites para los valores tan extremos que están mal.
-limite_inferior = q1 - 8 * riq
-limite_superior = q3 + 8 * riq
-es_extremo = ((precios < limite_inferior) | (precios > limite_superior)) & ((Productos != "Pan corriente marraqueta") | (precios == 22.5))
+limite_inferior = q1 - 1.5 * riq
+limite_superior = q3 + 1.5 * riq
+es_extremo = ((precios < limite_inferior) | (precios > limite_superior))
 df = df.loc[~es_extremo].copy()
-print(es_extremo.sum(), "elementos extremos.") #39
+print(es_extremo.sum(), "elementos extremos.") #451
 
 #Se guardan los datos en la base final.
 df.to_csv("Base_madre.csv", index=False, encoding="utf-8-sig")
