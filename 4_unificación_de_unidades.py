@@ -108,8 +108,6 @@ Tiene_no_usar = (
 )
 df = df.loc[~Tiene_no_usar].copy()
 print(f"Datos con unidades incorrectas: {Tiene_no_usar.sum()}.") #204
-#Crear columna de folio.
-df.insert(0, "Folio", [f"D{i:05d}" for i in range(1, len(df) + 1)])
 
 #Guardado de los datos.
 df.to_csv("4_Unidades_unificadas.csv", index=False, encoding="utf-8-sig")

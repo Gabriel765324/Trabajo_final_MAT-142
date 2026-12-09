@@ -25,6 +25,8 @@ es_extremo = ((precios < limite_inferior) | (precios > limite_superior))
 df = df.loc[~es_extremo].copy()
 print(es_extremo.sum(), "elementos extremos.") #451
 
+#Crear columna de folio.
+df.insert(0, "Folio", [f"D{i:05d}" for i in range(1, len(df) + 1)])
 #Se guardan los datos en la base final.
 df.to_csv("Base_madre.csv", index=False, encoding="utf-8-sig")
 df.to_excel("Base_madre.xlsx", index=False, engine="openpyxl")
