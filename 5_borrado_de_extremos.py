@@ -23,7 +23,7 @@ limite_inferior = q1 - 1.5 * riq
 limite_superior = q3 + 1.5 * riq
 es_extremo = ((precios < limite_inferior) | (precios > limite_superior))
 df = df.loc[~es_extremo].copy()
-print(es_extremo.sum(), "elementos extremos.") #451
+print(es_extremo.sum(), "elementos extremos.") #459
 
 #Crear columna de folio.
 df.insert(0, "Folio", [f"D{i:05d}" for i in range(1, len(df) + 1)])

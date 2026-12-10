@@ -109,7 +109,7 @@ Tiene_no_usar = (
     .any(axis=1)
 )
 df = df.loc[~Tiene_no_usar].copy()
-print(f"Datos con unidades incorrectas: {Tiene_no_usar.sum()}.") #204
+print(f"Datos con unidades incorrectas: {Tiene_no_usar.sum()}.") #128
 
 #Guardado de los datos.
 df.to_csv("4_Unidades_unificadas.csv", index=False, encoding="utf-8-sig")
