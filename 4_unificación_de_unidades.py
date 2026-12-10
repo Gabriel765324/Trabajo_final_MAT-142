@@ -10,7 +10,7 @@ Multiplicadores = {
     "Libra": 2.20462,
     "Gramo": 1000,
     "Quintal": 0.0220462,
-    "Arroba":  1 / 11.339809,
+    "Arroba":  1 / 11.502,
     "Mililitro": 1000,
     "Litro": 1,
     "Kilogramo": 1,
@@ -53,8 +53,9 @@ for i in range(len(Productos)):
             Valores[i] /= 2
         elif Variedades[i] == "900ml":
             Valores[i] *= 10 / 9
-        Unidades[i] = "Litro"
-    if Productos[i] == "Alquiler de la vivienda (departamento 2d o 3d)" and Unidades[i] != "Metro cuadrado":
+        Valores[i] *= 9 / 10
+        Unidades[i] = "0.9 litros"
+    if Productos[i] == "Alquiler de la vivienda (departamento 2d o 3d)" and Unidades[i] != "Mes":
         Unidades[i] = "No usar."
     if Productos[i] == "Azúcar" and Unidades[i] == "Unidad":
         Unidades[i] = "Kilogramo"
@@ -64,7 +65,8 @@ for i in range(len(Productos)):
         Unidades[i] = "Maple"
         Valores[i] *= 30
     if Productos[i] == "Leche pasteurizada (píl bolsa de 1 litro)":
-        Unidades[i] = "Litro"
+        Valores[i] *= 946 / 1000
+        Unidades[i] = "946 mililitros"
     if Productos[i] == "Manzana roja" and Unidades[i] == "Kilogramo":
         Unidades[i] = "No usar."
     if Productos[i] == "Tomate" and Unidades[i] == "Unidad":
